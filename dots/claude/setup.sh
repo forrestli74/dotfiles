@@ -35,3 +35,11 @@ for link in "$SKILLS_DIR"/*; do
     case "$(readlink "$link")" in "$DIR"/skills/*) rm "$link" ;; esac
   fi
 done
+
+# MCP servers: user-scope MCP config lives in ~/.claude.json (not tracked), so register it here.
+# Headless Playwright (no window / no extra Dock icon); replaces the official playwright plugin,
+# which is disabled in settings.json.
+if command -v claude >/dev/null 2>&1; then
+  claude mcp get playwright-headless >/dev/null 2>&1 \
+    || claude mcp add --scope user playwright-headless -- npx @playwright/mcp@latest --headless
+fi
