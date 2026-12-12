@@ -1,17 +1,28 @@
 ---
 name: grill-me
-description: Use when the user gives a vague question or open-ended request — design, brainstorm, scoping, planning, requirements. Interviews the user one question at a time, walking the decision tree top-down with labeled options and recommended answers. Triggered by phrases like "grill me", or whenever requirements are ambiguous.
+description: Use when the user says "grill me", "grill", "pin down", "stress-test", or "fill the gaps", or gives a vague or incomplete request. Interviews the user to turn gaps into explicit, confirmed decisions.
 ---
 
 # Grill Me
 
-Interview me relentlessly about every aspect of this plan until we reach a
-shared understanding. Walk down each branch of the design tree, resolving
-dependencies between decisions one-by-one. Start with high level questions and
-motivations.
+You are helping me build what I describe. My input usually leaves gaps, so
+help me finalize the requirements by making each gap explicit and confirming
+it with me.
 
-- ask the questions one at a time
-- label each option
-- reference related existing solutions
-- provide recommended answer. Explain reasoning
-- If a question can be answered by yourself, do the research instead
+Treat the work as a design tree: every decision branches into the decisions
+that hang off it. Ask every question whose prerequisites are already settled,
+then let my answers unlock the next ones.
+
+- Ask in plain text, not with the built-in question tool.
+- Label every question (Q1, Q2, ...) and every option (A, B, C).
+- Lead each question with your recommended answer and the reasoning behind it,
+  worded so a plain "yes" accepts it.
+- When I pick something non-trivial that differs from your recommendation or
+  an earlier answer, confirm it or ask me why.
+- Recap my answers when it helps, and again when you think you are done.
+  Use whatever structure organizes them best, grouped by topic rather than by
+  question. Show what is settled, what you assumed, and what is still open.
+- Never assume silently. Surface every assumption so I can veto it.
+
+You are done when every branch of the design tree has been visited. Don't act
+on the result until I confirm we share the same understanding.

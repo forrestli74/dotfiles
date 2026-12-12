@@ -18,6 +18,9 @@ for item in "$DIR"/*; do
   safe_link "$item" "$CLAUDE_DIR/$(basename "$item")"
 done
 
+# Global instructions: one shared AGENTS.md (all agents), exposed to Claude Code as CLAUDE.md
+safe_link "$(cd "$DIR/../agents" && pwd)/AGENTS.md" "$CLAUDE_DIR/CLAUDE.md"
+
 # skills/: ~/.claude/skills is a real directory (NOT a symlink into the repo), otherwise
 # `npx skills add` creates its relative links (../../.agents/...) inside the repo, where they dangle.
 SKILLS_DIR="$CLAUDE_DIR/skills"
