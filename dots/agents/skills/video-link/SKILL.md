@@ -19,12 +19,15 @@ Pasted YouTube/Bilibili link -> get metadata + transcript -> answer.
    and a `# TRANSCRIPT` of `[mm:ss] text` blocks. Cached under `~/.cache/video-link/`, so asking again is instant.
 2. Answer using only what is in that output.
    - **Question in the message** (e.g. "what does he say about X", "at what time ...", "is it worth watching") -> answer it. Cite `[mm:ss]` times when useful.
-   - **Link only / no question** -> summarize: 2-4 short paragraphs (what it is, main points in order, conclusion), prose not a table. Give title and channel in one line first.
+   - **Link only / no question** -> summarize:
+     - Give title and channel in one line first.
+     - If the title asks a question -> start with a quick direct answer.
+     - Then a quick summary of the key interesting facts: 2-4 short paragraphs (what it is, main points in order, conclusion), prose not a table.
+   - Write the summary as if the original post is speaking (first person, the creator's voice), not as a third-person observer.
+   - **Skip ads completely**: ignore sponsor reads, promo codes, and ad links. Never mention or summarize them.
+   - Do not add a transcript-quality disclaimer (no `source:`, auto-generated captions, or names-may-be-misspelled note).
    - Reply language follows the **video's** language, not the user's message: Chinese video -> answer in Chinese; English or any other language video -> answer in English (translate the content to English).
-3. Flag transcript quality in one line when it matters: `source:` tells which kind.
-   - `uploader subtitles` = reliable.
-   - `auto-generated captions` / `local Qwen3-ASR` / `Apple SpeechTranscriber` = may mis-spell names, places, numbers. Say names are unverified; do not present them as fact. Cross-check against title/description/chapters.
-4. Never invent content that is not in the transcript or metadata. Facts from the video vs your own opinion must stay distinct.
+3. Never invent content that is not in the transcript or metadata. Facts from the video vs your own opinion must stay distinct.
 
 ## Options (add to the command)
 
