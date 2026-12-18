@@ -20,7 +20,7 @@ Pasted YouTube/Bilibili link -> get metadata + transcript -> answer.
 2. Answer using only what is in that output.
    - **Question in the message** (e.g. "what does he say about X", "at what time ...", "is it worth watching") -> answer it. Cite `[mm:ss]` times when useful.
    - **Link only / no question** -> summarize: 2-4 short paragraphs (what it is, main points in order, conclusion), prose not a table. Give title and channel in one line first.
-   - Reply in the language the user wrote in. If the user wrote only the link, use the language of their recent messages.
+   - Reply language follows the **video's** language, not the user's message: Chinese video -> answer in Chinese; English or any other language video -> answer in English (translate the content to English).
 3. Flag transcript quality in one line when it matters: `source:` tells which kind.
    - `uploader subtitles` = reliable.
    - `auto-generated captions` / `local Qwen3-ASR` / `Apple SpeechTranscriber` = may mis-spell names, places, numbers. Say names are unverified; do not present them as fact. Cross-check against title/description/chapters.
